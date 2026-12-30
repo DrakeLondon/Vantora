@@ -5,7 +5,7 @@
 
 import { auth } from "@clerk/nextjs/server";
 import { NextRequest, NextResponse } from "next/server";
-import { stripe } from "@/lib/stripe/client";
+import { getStripe } from "@/lib/stripe/client";
 import { db } from "@/lib/db";
 import { getOrCreateCompany } from "@/lib/data/company";
 
@@ -25,6 +25,8 @@ export async function POST(req: NextRequest) {
   if (!priceId) return NextResponse.json({ error: "Invalid plan" }, { status: 400 });
 
   const company = await getOrCreateCompany(userId);
+
+  const stripe = getStripe();
 
   // Get or create Stripe customer
   let customerId = company.stripeCustomerId;
