@@ -1,0 +1,662 @@
+{
+  "company": {
+    "name": "Apex Mechanical",
+    "type": "HVAC & Plumbing",
+    "location": "fictional",
+    "dataNote": "All figures are fictional demo data generated deterministically."
+  },
+  "fullYear": {
+    "revenue": 3544357,
+    "laborCost": 1099191,
+    "materialCost": 934678,
+    "vehicleCost": 171712,
+    "totalCost": 2205581,
+    "grossProfit": 1338776,
+    "grossMarginPct": 37.77,
+    "totalJobs": 5656,
+    "afterHoursJobs": 525
+  },
+  "revenuePerJob": 627,
+  "laborPct": 31.01,
+  "materialPct": 26.37,
+  "vehiclePct": 4.84,
+  "bestMonth": {
+    "month": "July 2026",
+    "revenue": 366847
+  },
+  "worstMonth": {
+    "month": "December 2025",
+    "revenue": 250876
+  },
+  "monthly": [
+    {
+      "month": "December 2025",
+      "shortLabel": "Dec '25",
+      "revenue": 250876,
+      "labor": 78976,
+      "materials": 54579,
+      "vehicle": 12525,
+      "cost": 146080,
+      "grossProfit": 104796,
+      "grossMarginPct": 41.77,
+      "jobs": 452
+    },
+    {
+      "month": "January 2026",
+      "shortLabel": "Jan '26",
+      "revenue": 258875,
+      "labor": 82419,
+      "materials": 55746,
+      "vehicle": 13071,
+      "cost": 151236,
+      "grossProfit": 107639,
+      "grossMarginPct": 41.58,
+      "jobs": 461
+    },
+    {
+      "month": "February 2026",
+      "shortLabel": "Feb '26",
+      "revenue": 254848,
+      "labor": 80159,
+      "materials": 58767,
+      "vehicle": 12884,
+      "cost": 151810,
+      "grossProfit": 103038,
+      "grossMarginPct": 40.43,
+      "jobs": 448
+    },
+    {
+      "month": "March 2026",
+      "shortLabel": "Mar '26",
+      "revenue": 260210,
+      "labor": 80564,
+      "materials": 64733,
+      "vehicle": 12905,
+      "cost": 158202,
+      "grossProfit": 102008,
+      "grossMarginPct": 39.2,
+      "jobs": 443
+    },
+    {
+      "month": "April 2026",
+      "shortLabel": "Apr '26",
+      "revenue": 288728,
+      "labor": 85832,
+      "materials": 77222,
+      "vehicle": 13474,
+      "cost": 176528,
+      "grossProfit": 112200,
+      "grossMarginPct": 38.86,
+      "jobs": 480
+    },
+    {
+      "month": "May 2026",
+      "shortLabel": "May '26",
+      "revenue": 327944,
+      "labor": 96999,
+      "materials": 91651,
+      "vehicle": 14965,
+      "cost": 203615,
+      "grossProfit": 124329,
+      "grossMarginPct": 37.91,
+      "jobs": 492
+    },
+    {
+      "month": "June 2026",
+      "shortLabel": "Jun '26",
+      "revenue": 352203,
+      "labor": 103768,
+      "materials": 102378,
+      "vehicle": 16818,
+      "cost": 222964,
+      "grossProfit": 129239,
+      "grossMarginPct": 36.69,
+      "jobs": 478
+    },
+    {
+      "month": "July 2026",
+      "shortLabel": "Jul '26",
+      "revenue": 366847,
+      "labor": 110677,
+      "materials": 106602,
+      "vehicle": 16940,
+      "cost": 234219,
+      "grossProfit": 132628,
+      "grossMarginPct": 36.15,
+      "jobs": 496
+    },
+    {
+      "month": "August 2026",
+      "shortLabel": "Aug '26",
+      "revenue": 344232,
+      "labor": 106073,
+      "materials": 99216,
+      "vehicle": 16196,
+      "cost": 221485,
+      "grossProfit": 122747,
+      "grossMarginPct": 35.66,
+      "jobs": 480
+    },
+    {
+      "month": "September 2026",
+      "shortLabel": "Sep '26",
+      "revenue": 305160,
+      "labor": 96346,
+      "materials": 85995,
+      "vehicle": 14428,
+      "cost": 196769,
+      "grossProfit": 108391,
+      "grossMarginPct": 35.52,
+      "jobs": 483
+    },
+    {
+      "month": "October 2026",
+      "shortLabel": "Oct '26",
+      "revenue": 270911,
+      "labor": 87924,
+      "materials": 71245,
+      "vehicle": 13783,
+      "cost": 172952,
+      "grossProfit": 97959,
+      "grossMarginPct": 36.16,
+      "jobs": 481
+    },
+    {
+      "month": "November 2026",
+      "shortLabel": "Nov '26",
+      "revenue": 263523,
+      "labor": 89454,
+      "materials": 66544,
+      "vehicle": 13723,
+      "cost": 169721,
+      "grossProfit": 93802,
+      "grossMarginPct": 35.6,
+      "jobs": 462
+    }
+  ],
+  "byService": [
+    {
+      "id": "ac",
+      "name": "Air conditioning installation",
+      "revenue": 1075365,
+      "laborCost": 214915,
+      "materialCost": 484964,
+      "vehicleCost": 32933,
+      "totalCost": 732812,
+      "grossProfit": 342553,
+      "grossMarginPct": 31.85,
+      "jobs": 147,
+      "revSharePct": 30.34,
+      "avgTicket": 7315
+    },
+    {
+      "id": "maint",
+      "name": "HVAC maintenance",
+      "revenue": 632644,
+      "laborCost": 219260,
+      "materialCost": 75208,
+      "vehicleCost": 34674,
+      "totalCost": 329142,
+      "grossProfit": 303502,
+      "grossMarginPct": 47.97,
+      "jobs": 2956,
+      "revSharePct": 17.85,
+      "avgTicket": 214
+    },
+    {
+      "id": "emerg",
+      "name": "Emergency repairs",
+      "revenue": 919981,
+      "laborCost": 386299,
+      "materialCost": 132265,
+      "vehicleCost": 55962,
+      "totalCost": 574526,
+      "grossProfit": 345455,
+      "grossMarginPct": 37.55,
+      "jobs": 1403,
+      "revSharePct": 25.96,
+      "avgTicket": 656
+    },
+    {
+      "id": "plumb",
+      "name": "Plumbing installations",
+      "revenue": 557097,
+      "laborCost": 162507,
+      "materialCost": 227783,
+      "vehicleCost": 22729,
+      "totalCost": 413019,
+      "grossProfit": 144078,
+      "grossMarginPct": 25.86,
+      "jobs": 234,
+      "revSharePct": 15.72,
+      "avgTicket": 2381
+    },
+    {
+      "id": "drain",
+      "name": "Drain cleaning",
+      "revenue": 359270,
+      "laborCost": 116210,
+      "materialCost": 14458,
+      "vehicleCost": 25414,
+      "totalCost": 156082,
+      "grossProfit": 203188,
+      "grossMarginPct": 56.56,
+      "jobs": 916,
+      "revSharePct": 10.14,
+      "avgTicket": 392
+    }
+  ],
+  "bySegment": [
+    {
+      "id": "res",
+      "name": "Residential retail",
+      "revenue": 1561993,
+      "totalCost": 969347,
+      "grossProfit": 592646,
+      "grossMarginPct": 37.94,
+      "jobs": 1926,
+      "revSharePct": 44.07,
+      "avgTicket": 811
+    },
+    {
+      "id": "plan",
+      "name": "Maintenance plan members",
+      "revenue": 510374,
+      "totalCost": 276264,
+      "grossProfit": 234110,
+      "grossMarginPct": 45.87,
+      "jobs": 1732,
+      "revSharePct": 14.4,
+      "avgTicket": 295
+    },
+    {
+      "id": "pm",
+      "name": "Property managers",
+      "revenue": 466889,
+      "totalCost": 295223,
+      "grossProfit": 171666,
+      "grossMarginPct": 36.77,
+      "jobs": 727,
+      "revSharePct": 13.17,
+      "avgTicket": 642
+    },
+    {
+      "id": "com",
+      "name": "Commercial",
+      "revenue": 662740,
+      "totalCost": 396147,
+      "grossProfit": 266593,
+      "grossMarginPct": 40.23,
+      "jobs": 1177,
+      "revSharePct": 18.7,
+      "avgTicket": 563
+    },
+    {
+      "id": "bld",
+      "name": "New construction",
+      "revenue": 342361,
+      "totalCost": 268600,
+      "grossProfit": 73761,
+      "grossMarginPct": 21.54,
+      "jobs": 94,
+      "revSharePct": 9.66,
+      "avgTicket": 3642
+    }
+  ],
+  "momGrowth": [
+    {
+      "month": "Dec '25",
+      "revenue": 250876,
+      "growthPct": null
+    },
+    {
+      "month": "Jan '26",
+      "revenue": 258875,
+      "growthPct": 3.19
+    },
+    {
+      "month": "Feb '26",
+      "revenue": 254848,
+      "growthPct": -1.56
+    },
+    {
+      "month": "Mar '26",
+      "revenue": 260210,
+      "growthPct": 2.1
+    },
+    {
+      "month": "Apr '26",
+      "revenue": 288728,
+      "growthPct": 10.96
+    },
+    {
+      "month": "May '26",
+      "revenue": 327944,
+      "growthPct": 13.58
+    },
+    {
+      "month": "Jun '26",
+      "revenue": 352203,
+      "growthPct": 7.4
+    },
+    {
+      "month": "Jul '26",
+      "revenue": 366847,
+      "growthPct": 4.16
+    },
+    {
+      "month": "Aug '26",
+      "revenue": 344232,
+      "growthPct": -6.16
+    },
+    {
+      "month": "Sep '26",
+      "revenue": 305160,
+      "growthPct": -11.35
+    },
+    {
+      "month": "Oct '26",
+      "revenue": 270911,
+      "growthPct": -11.22
+    },
+    {
+      "month": "Nov '26",
+      "revenue": 263523,
+      "growthPct": -2.73
+    }
+  ],
+  "quarters": [
+    {
+      "label": "Q1 2026 (Jan–Mar)",
+      "revenue": 773933,
+      "cost": 461248,
+      "grossProfit": 312685,
+      "grossMarginPct": 40.4,
+      "jobs": 1352
+    },
+    {
+      "label": "Q2 2026 (Apr–Jun)",
+      "revenue": 968875,
+      "cost": 603107,
+      "grossProfit": 365768,
+      "grossMarginPct": 37.75,
+      "jobs": 1450
+    },
+    {
+      "label": "Q3 2026 (Jul–Sep)",
+      "revenue": 1016239,
+      "cost": 652473,
+      "grossProfit": 363766,
+      "grossMarginPct": 35.8,
+      "jobs": 1459
+    },
+    {
+      "label": "Q4 2026 (Oct–Nov)",
+      "revenue": 534434,
+      "cost": 342673,
+      "grossProfit": 191761,
+      "grossMarginPct": 35.88,
+      "jobs": 943
+    }
+  ],
+  "topCustomers": [
+    {
+      "name": "Harborview Property Group",
+      "revenue": 105166,
+      "jobs": 135
+    },
+    {
+      "name": "Bayside Medical Plaza",
+      "revenue": 82116,
+      "jobs": 116
+    },
+    {
+      "name": "Summit Fitness Club",
+      "revenue": 72550,
+      "jobs": 135
+    },
+    {
+      "name": "Oakmont Development",
+      "revenue": 69724,
+      "jobs": 17
+    },
+    {
+      "name": "Delmar Dental Group",
+      "revenue": 69079,
+      "jobs": 144
+    },
+    {
+      "name": "Keystone Homes",
+      "revenue": 65351,
+      "jobs": 16
+    },
+    {
+      "name": "Pinecrest Realty Partners",
+      "revenue": 63614,
+      "jobs": 88
+    },
+    {
+      "name": "Cedar Row Management",
+      "revenue": 62901,
+      "jobs": 91
+    },
+    {
+      "name": "Brightstone Custom Homes",
+      "revenue": 62108,
+      "jobs": 17
+    },
+    {
+      "name": "Vista Ridge Builders",
+      "revenue": 61636,
+      "jobs": 15
+    },
+    {
+      "name": "Sunridge Apartments",
+      "revenue": 57351,
+      "jobs": 89
+    },
+    {
+      "name": "Brightpath Daycare",
+      "revenue": 57110,
+      "jobs": 87
+    },
+    {
+      "name": "Corner Bakehouse",
+      "revenue": 56940,
+      "jobs": 98
+    },
+    {
+      "name": "Westfield Office Park",
+      "revenue": 56400,
+      "jobs": 84
+    },
+    {
+      "name": "Pacific Coast Veterinary",
+      "revenue": 52663,
+      "jobs": 92
+    },
+    {
+      "name": "Lakeshore Rentals LLC",
+      "revenue": 52572,
+      "jobs": 87
+    },
+    {
+      "name": "Redline Auto Care",
+      "revenue": 52426,
+      "jobs": 85
+    },
+    {
+      "name": "Mesa Verde Residential",
+      "revenue": 50443,
+      "jobs": 92
+    },
+    {
+      "name": "Sage & Stone Salon",
+      "revenue": 50369,
+      "jobs": 94
+    },
+    {
+      "name": "Raj Nolan",
+      "revenue": 47836,
+      "jobs": 39
+    }
+  ],
+  "afterHours": {
+    "jobs": 525,
+    "revenue": 370798,
+    "avgTicket": 706
+  },
+  "software": {
+    "items": [
+      {
+        "name": "FieldPro Dispatch",
+        "category": "Field service management",
+        "monthlyPrice": 689,
+        "status": "core",
+        "usage": 0.94
+      },
+      {
+        "name": "TruckTrack GPS",
+        "category": "Fleet tracking",
+        "monthlyPrice": 312,
+        "status": "core",
+        "usage": 0.91
+      },
+      {
+        "name": "PricingBook Pro",
+        "category": "Flat-rate pricing",
+        "monthlyPrice": 279,
+        "status": "core",
+        "usage": 0.88
+      },
+      {
+        "name": "Google Workspace",
+        "category": "Email & files (18 users)",
+        "monthlyPrice": 216,
+        "status": "core",
+        "usage": 0.97
+      },
+      {
+        "name": "PayrollOne",
+        "category": "Payroll",
+        "monthlyPrice": 164,
+        "status": "core",
+        "usage": 1
+      },
+      {
+        "name": "QuickLedger Accounting",
+        "category": "Bookkeeping",
+        "monthlyPrice": 129,
+        "status": "core",
+        "usage": 1
+      },
+      {
+        "name": "TrainHub LMS",
+        "category": "Technician training",
+        "monthlyPrice": 119,
+        "status": "seasonal",
+        "usage": 0.4
+      },
+      {
+        "name": "DocuSignery",
+        "category": "E-signatures",
+        "monthlyPrice": 65,
+        "status": "core",
+        "usage": 0.8
+      },
+      {
+        "name": "ServiceWave CRM",
+        "category": "Customer follow-up",
+        "monthlyPrice": 349,
+        "status": "review",
+        "usage": 0.22,
+        "note": "3 of 14 seats active. Overlaps FieldPro CRM module."
+      },
+      {
+        "name": "RouteMapper Pro",
+        "category": "Route planning",
+        "monthlyPrice": 219,
+        "status": "review",
+        "usage": 0.31,
+        "note": "Overlaps FieldPro routing and TruckTrack."
+      },
+      {
+        "name": "ReviewRocket",
+        "category": "Review requests",
+        "monthlyPrice": 199,
+        "status": "review",
+        "usage": 0.35,
+        "note": "Review volume unchanged since launch."
+      },
+      {
+        "name": "AdSnap Analytics",
+        "category": "Ad reporting",
+        "monthlyPrice": 149,
+        "status": "review",
+        "usage": 0.12,
+        "note": "No logins recorded since September."
+      },
+      {
+        "name": "WebChatly",
+        "category": "Website chat widget",
+        "monthlyPrice": 89,
+        "status": "review",
+        "usage": 0.18,
+        "note": "Few chats started."
+      },
+      {
+        "name": "ScanDocs Cloud",
+        "category": "Document storage",
+        "monthlyPrice": 79,
+        "status": "review",
+        "usage": 0.09,
+        "note": "Duplicate of Google Workspace storage."
+      }
+    ],
+    "totalMonthly": 3057,
+    "reviewSavingsIfCancelled": 13008
+  },
+  "insurance": {
+    "items": [
+      {
+        "name": "General liability",
+        "monthlyAvg": 3317
+      },
+      {
+        "name": "Workers' compensation",
+        "monthlyAvg": 3092
+      },
+      {
+        "name": "Commercial auto",
+        "monthlyAvg": 1413
+      },
+      {
+        "name": "Umbrella policy",
+        "monthlyAvg": 350
+      }
+    ],
+    "totalMonthly": 8172
+  },
+  "marketing": [
+    {
+      "name": "Local Services Ads",
+      "annualEst": 76680
+    },
+    {
+      "name": "LeadBridge lead marketplace",
+      "annualEst": 45900
+    },
+    {
+      "name": "Direct mail",
+      "annualEst": 25200
+    },
+    {
+      "name": "Website & SEO",
+      "annualEst": 19200
+    },
+    {
+      "name": "Social & referral rewards",
+      "annualEst": 9720
+    }
+  ]
+}

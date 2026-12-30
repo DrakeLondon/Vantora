@@ -1,0 +1,132 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ── Company ───────────────────────────────────────────────────────────────
+// One Company per Clerk user. Single-user model — no Clerk orgs required.
+model Company {
+  id               String    @id @default(cuid())
+  clerkUserId      String    @unique
+  name             String    @default("My Company")
+  industry         String?
+  fiscalMonthStart Int       @default(1) // 1 = January
+  plan             Plan      @default(TRIAL)
+  trialEndsAt      DateTime?
+  stripeCustomerId String?   @unique
+  stripeSubId      String?   @unique
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  plaidItems   PlaidItem[]
+  accounts     Account[]
+  transactions Transaction[]
+  summaries    MonthlySummary[]
+}
+
+// ── PlaidItem ─────────────────────────────────────────────────────────────
+// One row per bank connection. A company can connect multiple banks.
+model PlaidItem {
+  id              String   @id @default(cuid())
+  companyId       String
+  company         Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  plaidItemId     String   @unique
+  accessToken     String   // encrypted in transit, stored in env-keyed DB
+  institutionId   String?
+  institutionName String?
+  lastSyncedAt    DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  accounts Account[]
+}
+
+// ── Account ───────────────────────────────────────────────────────────────
+model Account {
+  id              String     @id @default(cuid())
+  companyId       String
+  company         Company    @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  plaidItemId     String?
+  plaidItem       PlaidItem? @relation(fields: [plaidItemId], references: [id])
+  plaidAccountId  String?    @unique
+  name            String
+  officialName    String?
+  type            String     // checking, savings, credit, investment
+  subtype         String?
+  balance         Float      @default(0)
+  mask            String?
+  institutionName String?
+  isActive        Boolean    @default(true)
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+
+  transactions Transaction[]
+}
+
+// ── Transaction ───────────────────────────────────────────────────────────
+model Transaction {
+  id           String      @id @default(cuid())
+  companyId    String
+  company      Company     @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  accountId    String?
+  account      Account?    @relation(fields: [accountId], references: [id])
+  plaidTxId    String?     @unique
+  // Plaid convention: positive = money out (expense), negative = money in (revenue)
+  amount       Float
+  date         DateTime
+  name         String
+  merchantName String?
+  category     TxCategory  @default(OTHER_EXPENSE)
+  pending      Boolean     @default(false)
+  createdAt    DateTime    @default(now())
+
+  @@index([companyId, date])
+  @@index([companyId, category])
+}
+
+// ── MonthlySummary ────────────────────────────────────────────────────────
+// Pre-computed monthly roll-ups. Rebuilt whenever transactions sync.
+model MonthlySummary {
+  id          String   @id @default(cuid())
+  companyId   String
+  company     Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  year        Int
+  month       Int      // 1–12
+  revenue     Float    @default(0)
+  labor       Float    @default(0)
+  materials   Float    @default(0)
+  vehicle     Float    @default(0)
+  software    Float    @default(0)
+  insurance   Float    @default(0)
+  otherCosts  Float    @default(0)
+  updatedAt   DateTime @updatedAt
+
+  @@unique([companyId, year, month])
+  @@index([companyId])
+}
+
+// ── Enums ─────────────────────────────────────────────────────────────────
+enum TxCategory {
+  REVENUE
+  LABOR        // payroll, payroll services
+  MATERIALS    // suppliers, hardware stores
+  VEHICLE      // fuel, fleet, auto
+  SOFTWARE     // subscriptions, SaaS tools
+  INSURANCE    // business insurance
+  RENT         // office, storage, equipment
+  UTILITIES    // electric, water, gas, phone
+  MARKETING    // advertising, promo
+  TAXES        // tax payments
+  TRANSFER     // internal transfers, ignored
+  OTHER_EXPENSE
+}
+
+enum Plan {
+  TRIAL
+  STARTER
+  PROFESSIONAL
+  ENTERPRISE
+}
