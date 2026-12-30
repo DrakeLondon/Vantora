@@ -1,6 +1,6 @@
 "use client";
 
-import { Transaction } from "@prisma/client";
+type Transaction = { id: string; category: string | null; amount: number };
 
 type Budget = { id: string; category: string; amount: number };
 

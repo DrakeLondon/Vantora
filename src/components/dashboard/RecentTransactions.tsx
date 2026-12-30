@@ -1,6 +1,6 @@
 "use client";
 
-import { Transaction } from "@prisma/client";
+type Transaction = { id: string; name: string; category: string | null; amount: number; date: Date | string };
 import { format } from "date-fns";
 
 type Props = {

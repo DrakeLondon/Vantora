@@ -29,8 +29,8 @@ export async function POST(req: NextRequest) {
     },
   });
 
-  const totalBalance = (company?.accounts ?? []).reduce((s, a) => s + a.balance, 0);
-  const banks = (company?.plaidItems ?? []).map((p) => p.institutionName ?? "Bank").join(", ");
+  const totalBalance = (company?.accounts ?? []).reduce((s: number, a: { balance: number }) => s + a.balance, 0);
+  const banks = (company?.plaidItems ?? []).map((p: { institutionName: string | null }) => p.institutionName ?? "Bank").join(", ");
 
   // Build a compact financial context string
   const { monthly, fullYear, source, companyName } = data;
@@ -49,7 +49,7 @@ ${company ? `Plan: ${company.plan}` : ""}
 
 ## Cash Position
 Total bank balance: $${Math.round(totalBalance).toLocaleString()}
-${(company?.accounts ?? []).map((a) => `- ${a.name} (${a.type}): $${Math.round(a.balance).toLocaleString()}`).join("\n")}
+${(company?.accounts ?? []).map((a: { name: string; type: string; balance: number }) => `- ${a.name} (${a.type}): $${Math.round(a.balance).toLocaleString()}`).join("\n")}
 
 ## Full-Year Performance (last 12 months)
 Revenue: $${fullYear.revenue.toLocaleString()}

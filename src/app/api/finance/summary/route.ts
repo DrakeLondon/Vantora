@@ -28,11 +28,11 @@ export async function GET() {
     }),
   ]);
 
-  const cashBalance = accounts.reduce((s, a) => s + a.balance, 0);
+  const cashBalance = accounts.reduce((s: number, a: { balance: number }) => s + a.balance, 0);
   // Plaid convention: negative amount = money in (revenue), positive = money out (expense)
-  const thisRevenue = thisMonth.filter((t) => t.amount < 0).reduce((s, t) => s + Math.abs(t.amount), 0);
-  const thisExpenses = thisMonth.filter((t) => t.amount > 0).reduce((s, t) => s + t.amount, 0);
-  const lastRevenue = lastMonth.filter((t) => t.amount < 0).reduce((s, t) => s + Math.abs(t.amount), 0);
+  const thisRevenue = thisMonth.filter((t: { amount: number }) => t.amount < 0).reduce((s: number, t: { amount: number }) => s + Math.abs(t.amount), 0);
+  const thisExpenses = thisMonth.filter((t: { amount: number }) => t.amount > 0).reduce((s: number, t: { amount: number }) => s + t.amount, 0);
+  const lastRevenue = lastMonth.filter((t: { amount: number }) => t.amount < 0).reduce((s: number, t: { amount: number }) => s + Math.abs(t.amount), 0);
   const momRevenue = lastRevenue > 0 ? ((thisRevenue - lastRevenue) / lastRevenue) * 100 : 0;
   const burnRate = thisExpenses;
   const runway = burnRate > 0 ? cashBalance / burnRate : 999;
